@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class Parcial2NCapasApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(Parcial2NCapasApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(Parcial2NCapasApplication.class, args);
+    }
 
 }
